@@ -6,6 +6,15 @@ See also: [computer architecture](comparch.md)
 
 # Intro
 
+## Intro: AMD
+
+- Deep Dive into Matrix Optimization on AMD GPUs
+	- Optimizing Matrix Multiplication on RDNA3: 50 TFlops and 60% Faster Than rocBLAS
+	- 2025; Sebastien Vince
+	- https://seb-v.github.io/optimization/update/2025/01/20/Fast-GPU-Matrix-multiplication.html
+
+## Intro: NVIDIA
+
 - Inside NVIDIA GPUs: Anatomy of high performance matmul kernels
 	- 2025; Aleksa Gordić
 	- https://www.aleksagordic.com/blog/matmul
