@@ -1501,6 +1501,10 @@ See also: [Testing](https://github.com/MattPD/cpplinks/blob/master/testing.md): 
 
 #### Testing: Readings: Performance Optimization: 2026
 
+- CPerfSmith: A Randomized C Program Generator for Performance-Oriented Compiler Testing
+	- CC 2026: ACM SIGPLAN International Conference on Compiler Construction
+	- Yashwanth Boda, Abhijit Chunduri, Ruchi Kumari, Awanish Pandey
+	- https://doi.org/10.1145/3771775.3786271
 - Optimization-Aware Test Generation for Deep Learning Compilers
 	- IEEE/ACM International Conference on Software Engineering (ICSE) 2026
 	- Qingchao Shen, Zan Wang, Haoyang Ma, Yongqiang Tian, Lili Huang, Zibo Xiao, Junjie Chen, Shing-Chi Cheung
