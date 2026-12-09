@@ -115,6 +115,11 @@
 
 ## C++29: Trip Reports
 
+### C++29: Trip Reports: 2026-11
+
+- C++26 is done (again)! — Trip report: November 2026 ISO C++ standards meeting (Búzios, Brazil)
+	- https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/
+
 ### C++29: Trip Reports: 2026-06
 
 - C++ Lifetime-End Pointer-Zap and OOTA Progress
