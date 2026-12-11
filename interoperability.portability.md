@@ -140,6 +140,17 @@
 		- Jeff R. Hammond
 		- https://www.youtube.com/watch?v=2-4ph2vryiw
 		- https://users.ugent.be/~kehoste/eum25/014_eum25_keynote_JeffHammond_MPI.pdf
+- Removing an empty base class can break ABI
+	- https://quuxplusone.github.io/blog/2021/05/07/std-iterator-as-a-base-class/
+- Some thoughts on binary compatibility - http://blog.qt.io/blog/2009/08/12/some-thoughts-on-binary-compatibility/
+- Some thoughts on calling convention - http://blog.qt.io/blog/2009/08/15/some-thoughts-on-calling-convention/
+- The Importance of Calling Conventions - http://blog.aaronballman.com/2011/04/the-importance-of-calling-conventions/
+- The value of passing by value - https://www.macieira.org/blog/2012/02/the-value-of-passing-by-value/
+- X86-64 System V Application Binary Interface
+	- https://github.com/hjl-tools/x86-psABI/wiki/X86-psABI
+
+### ABI: Readings: Research
+
 - Realistic Realizability: Specifying ABIs You Can Count On
 	- Object-Oriented Programming Systems, Languages, and Applications (OOPSLA) 2024
 	- Andrew Wagner, Zachary Eisbach, Amal Ahmed
@@ -155,19 +166,17 @@
 		- Big Specification: Specification, Proof, and Testing at Scale (BSPW) 2024
 		- Amal Ahmed
 		- https://www.youtube.com/watch?v=FtdSqzN6xVQ
-- Removing an empty base class can break ABI
-	- https://quuxplusone.github.io/blog/2021/05/07/std-iterator-as-a-base-class/
-- Some thoughts on binary compatibility - http://blog.qt.io/blog/2009/08/12/some-thoughts-on-binary-compatibility/
-- Some thoughts on calling convention - http://blog.qt.io/blog/2009/08/15/some-thoughts-on-calling-convention/
 - Specifying ABIs with Realizability and Type-Preserving Compilation
 	- Workshop on Principles of Secure Compilation (PriSC) 2026
 	- Brianna Marshall, Ryan Doenges, Owen Duckham, Ari Prakash, Maxime Legoupil, Elan Semenova, Lars Birkedal, Amal Ahmed
 	- https://ari.foo/pubs/richwasm-prisc26.pdf
 	- https://popl26.sigplan.org/details/prisc-2026-papers/11/Specifying-ABIs-with-Realizability-and-Type-Preserving-Compilation
-- The Importance of Calling Conventions - http://blog.aaronballman.com/2011/04/the-importance-of-calling-conventions/
-- The value of passing by value - https://www.macieira.org/blog/2012/02/the-value-of-passing-by-value/
-- X86-64 System V Application Binary Interface
-	- https://github.com/hjl-tools/x86-psABI/wiki/X86-psABI
+- Type-Directed Specification of ABIs for WebAssembly
+	- POPL 2027
+	- Brianna Marshall, Ryan Doenges, Mathias Pedersen, Elan Semenova, Owen Duckham, Lars Birkedal, Amal Ahmed
+	- https://doi.org/10.1145/3871788
+	- https://github.com/RichWasm/iris-richwasm
+	- https://www.cs.au.dk/~birke/papers/2027-popl-type-directed-spec-of-abis-for-wasm.pdf
 
 ## ABI: Software
 
