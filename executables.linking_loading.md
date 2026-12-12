@@ -494,7 +494,7 @@ See also:
 - Dynamic Loader Oriented Programming on Linux
 	- Reversing and Offensive-oriented Trends Symposium (ROOTS) 2017
 	- Julian Kirsch, Bruno Bierbaumer, Thomas Kittel, and Claudia Eckert
-	- https://kirschju.re/projects/static/kirsch-roots-2017-paper.pdf
+	- https://kirschju.re/slides/kirsch-bierbaumer-deepsec-2017-lop-wiedergaenger.pdf
 	- https://github.com/kirschju/wiedergaenger
 - Types for the Chain of Trust: No (loader) write left behind
 	- 2018 PhD dissertation; Rebecca .bx Shapiro
