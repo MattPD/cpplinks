@@ -921,6 +921,11 @@ See also: [Testing](https://github.com/MattPD/cpplinks/blob/master/testing.md): 
 
 #### Testing: Readings: Fuzzing: 2026
 
+- Data-driven Test Generation for Fuzzing AI Compiler
+	- ICSE-Companion 2026
+	- Qingchao Shen
+	- https://arxiv.org/abs/2601.17450
+	- https://doi.org/10.1145/3774748.3787621
 - FeatureFuzz: Treating Bug-prone Features as Core Primitives for Compiler Fuzzing
 	- CCS 2026: ACM SIGSAC Conference on Computer and Communications Security
 	- Xingbang He, Yuanwei Chen, Hao Wu, Jikang Zhang, Zicheng Wang, Ligeng Chen, Junjie Peng, Haiyang Wei, Yi Qian, Tiantai Zhang, Linzhang Wang, Bing Mao
