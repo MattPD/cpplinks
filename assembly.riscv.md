@@ -305,6 +305,12 @@ Zvbb, Zvbc, Zvkb, Zvkg, Zvkn, Zvknc, Zvkned, Zvkng, Zvknha, Zvknhb, Zvks, Zvksc,
 	- 2023-10-15
 	- https://fprox.substack.com/p/zimopzcmop-may-be-operations
 
+#### Instruction Set Architecture: Extensions: Zvbec: Vector Bit Expand and Compress
+
+- RISC-V Vector Bit Compress/Expand Project
+	- 2026-11-28
+	- https://fprox.substack.com/p/risc-v-vector-bit-compressexpand
+
 ### Instruction Set Architecture: Profiles
 
 - RISC-V Profiles: Defining sets of extensions for coherent ecosystems
