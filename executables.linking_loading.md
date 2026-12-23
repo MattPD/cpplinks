@@ -271,6 +271,10 @@ See also:
 - ELF symbol interposition and RTLD_LOCAL
 	- 2022; Kyle Huey
 	- https://pernos.co/blog/interposition-rtld-local/
+- Faster Program Loading on Linux
+	- 2026
+	- Rui Ueyama, Takahiro Shinagawa
+	- https://arxiv.org/abs/2612.23814
 - FixedASLR: .o ELF loader in a CTF task
 	- tmp.0ut Volume 4: 2025-03
 	- Gynvael Coldwind
