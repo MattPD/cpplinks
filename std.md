@@ -119,6 +119,8 @@
 
 - C++26 is done (again)! — Trip report: November 2026 ISO C++ standards meeting (Búzios, Brazil)
 	- https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/
+- Report from the Búzios 2026 ISO C++ Committee meeting
+	- https://mpusz.github.io/mp-units/HEAD/blog/2026/11/24/report-from-the-b%C3%BAzios-2026-iso-c-committee-meeting/
 
 ### C++29: Trip Reports: 2026-06
 
@@ -167,7 +169,6 @@
 	- https://www.youtube.com/watch?v=FqzrQf6Xr8g
 
 ## C++26: Trip Reports
-
 
 ### C++26: Trip Reports: 2026-03
 
