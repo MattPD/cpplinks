@@ -1497,6 +1497,12 @@ See also: [Computer Architecture](comparch.md)
 
 ## Branch Predictor: 2026
 
+- Branch Target Reuse: Practical Spectre-v2 Attacks in JIT Engines via Stale Branch Prediction Entries
+	- ACM Computer and Communications Security (CCS) 2026
+	- Sander Wiebing, Yuhui Zhu, Alessandro Biondi, Cristiano Giuffrida
+	- https://doi.org/10.1145/3830454.3846672
+	- https://www.vusec.net/projects/btr/
+	- https://github.com/vusec/btr
 - Occupy+Probe: Cross-Privilege Branch Target Buffer Side-Channel Attacks at Instruction Granularity
 	- Network and Distributed System Security Symposium (NDSS) 2026
 	- Kaiyuan Rong, Junqi Fang, Haixia Wang, Dapeng Ju, Dongsheng Wang
