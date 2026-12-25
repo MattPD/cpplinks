@@ -936,6 +936,14 @@ See also: [Testing](https://github.com/MattPD/cpplinks/blob/master/testing.md): 
 	- Yang Wang, Zeyu Lu, Beining Wu, Yibiao Yang, Hongmin Lu, Yuming Zhou
 	- https://doi.org/10.1016/j.scico.2025.103359
 	- https://doi.org/10.5281/zenodo.15709842
+- TenSure: Fuzzing Sparse Tensor Compilers (Registered Report)
+	- Fuzzing Workshop (FUZZING) 2026
+	- Kabilan Mahathevan, Yining Zhang, Muhammad Ali Gulzar, Kirshanthan Sundararajah
+	- https://dx.doi.org/10.14722/fuzzing.2026.23006
+	- https://kabilan.info/assets/pdf/tensure_fuzzing.pdf
+	- https://www.ndss-symposium.org/ndss-paper/auto-draft-689/
+	- TenSure: Sparse Tensor Compiler Fuzzer
+		- https://github.com/KabilanMA/TenSure/
 
 #### Testing: Readings: Fuzzing: 2025
 
