@@ -1013,6 +1013,11 @@
 	- Dave Rowland
 	- https://www.youtube.com/watch?v=eHmjkFdQl00
 	- https://github.com/drowaudio/presentations/blob/master/README.md#c-online-2026-lock-free-queues-in-the-multiverse-of-madness
+- Processor Design and Memory Models
+	- ACCU 2026
+	- Ofek Shilon
+	- https://www.youtube.com/watch?v=S_kAMFzg__M
+	- https://github.com/Digital-Medium/ACCU-On-Sea-Slides-2026/blob/main/Presentations/Processor_Design_and_Memory_Models.pdf
 - The Morning Briefing: C++ Concurrency Before the Hardware Reckoning
 	- C++Now 2026
 	- Fedor Pikus
