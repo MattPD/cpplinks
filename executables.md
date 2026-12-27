@@ -552,6 +552,8 @@ BTF: BPF Type Format
 		- https://binaryresearch.github.io/2020/01/15/Analyzing-ELF-Binaries-with-Malformed-Headers-Part-3-Solving-A-Corrupted-Keygenme.html
 - Analyzing The Simplest C++ Program
 	- https://oneraynyday.github.io/dev/2020/05/03/Analyzing-The-Simplest-C++-Program/
+- Anatomy of a CUDA Binary
+	- https://hiraditya.github.io/posts/anatomy-of-a-cuda-binary/
 - Anatomy of an ELF core file - https://www.gabriel.urdhr.fr/2015/05/29/core-file/
 - Armouring the ELF: Binary encryption on the UNIX platform
 	- Phrack Magazine #58 (2001-12-28)
