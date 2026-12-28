@@ -78,6 +78,10 @@ See also: [computer architecture](comparch.md)
 
 ## Communication: Readings
 
+- Distributed ML Systems Course
+	- https://uccl-project.github.io/distml/
+	- https://github.com/uccl-project/uccl/tree/main/distml-course
+
 ### Communication: Readings: 2026
 
 - Demystifying NVSHMEM: A System-Level Analysis on Symmetric Memory and Device-Initiated Operations in GPU Communication
