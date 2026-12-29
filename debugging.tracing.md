@@ -368,6 +368,10 @@ non-sampling-based processor tracing: [Intel BTS (Branch Trace Store)](#intel-bt
 	- https://mostlynerdless.de/blog/2024/09/10/hello-ebpf-collection-of-resources-for-ebpf-14-5/
 - Linux Tracing Workshops Materials - Sasha Goldshtein
 	- https://github.com/goldshtn/linux-tracing-workshop
+- Squeezing Performance out of eBPF
+	- What eBPF hooks, kernel reads, maps, rings, and arenas actually cost, measured across cores.
+	- 2026-08-30
+	- https://bitbison.io/blog/ebpf-performance/
 - The BSD Packet Filter
 	- USENIX Winter 1993; Steven McCanne and Van Jacobson
 	- https://www.usenix.org/conference/usenix-winter-1993-conference/presentation/bsd-packet-filter-new-architecture-user-level-
