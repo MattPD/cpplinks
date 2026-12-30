@@ -570,19 +570,19 @@ BTF: BPF Type Format
 - Dynamic Linking in ELF - http://dandylife.net/blog/archives/660
 - ELF - No Section Header? No Problem - https://em386.blogspot.com/2006/10/elf-no-section-header-no-problem.html
 - ELF Binary Mangling
-	- Part 1: Concepts - https://n0.lol/ebm/1.html
-	- Part 2: Golfin' - https://n0.lol/ebm/2.html
-	- Part 3: Weaponization - https://n0.lol/ebm/3.html
-	- Part 4: Limit Break - https://n0.lol/ebm/4.html
-- ELF File Format - http://resources.infosecinstitute.com/elf-file-format/
+	- Part 1: Concepts - https://n0.lol/ebm/1/
+	- Part 2: Golfin' - https://n0.lol/ebm/2/
+	- Part 3: Weaponization - https://n0.lol/ebm/3/
+	- Part 4: Limit Break - https://n0.lol/ebm/4/
+- ELF File Format - https://web.archive.org/web/20191122111520/https://resources.infosecinstitute.com/elf-file-format/
 - ELF hash function may overflow
 	- https://maskray.me/blog/2023-04-12-elf-hash-function
 - ELF Hello World Tutorial
-	- http://www.cirosantilli.com/elf-hello-world/
+	- https://ourbigbook.com/cirosantilli/elf-hello-world
 	- https://github.com/cirosantilli/cirosantilli.github.io/blob/master/elf-hello-world.md
 - ELF introspection, robustly and portably - http://www.cl.cam.ac.uk/~srk31/blog/devel/elf-introspection.html
 - ELF loading and dynamic linking - https://www.gabriel.urdhr.fr/2015/01/22/elf-linking/
-- ELF shared library injection forensics - https://backtrace.io/blog/elf-shared-library-injection-forensics/
+- ELF shared library injection forensics - https://engineering.backtrace.io/2016-04-14-elf-shared-library-injection-forensics/
 - ELF symbol lookup
 	- ELF: symbol lookup via DT_HASH - https://flapenguin.me/2017/04/24/elf-lookup-dt-hash/
 	- ELF: better symbol lookup via DT_GNU_HASH - https://flapenguin.me/2017/05/10/elf-lookup-dt-gnu-hash/
