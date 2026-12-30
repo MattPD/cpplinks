@@ -130,6 +130,13 @@ See also: Section 6.3 (Compiler Bug Debugging) in ["A Survey of Compiler Testing
 - GCC Wiki: Finding miscompilations on large testcases
 	- https://gcc.gnu.org/wiki/Analysing_Large_Testcases
 
+### Debugging: 2026
+
+- DiTOX: Fault Detection and Localization in the ONNX Optimizer
+	- ACM SIGPLAN International Conference on Compiler Construction (CC) 2026
+	- Nikolaos Louloudakis, Ajitha Rajan
+	- https://doi.org/10.1145/3771775.3786265
+
 ### Debugging: 2025
 
 - De-duplicating Silent Compiler Bugs via Deep Semantic Representation
