@@ -1225,6 +1225,10 @@ See also:
 	- Xcode new build system debugging tricks
 	- https://gist.github.com/ddunbar/2dda0e836c855ea96759d1d05f086d69
 - https://XcodeBuildSettings.com
+- Xcode compilation caching with Depot Cache
+	- 2026; Peter Hasko-Nagy
+	- how Xcode 26 compilation caching works (LLVM CAS, action cache, prefix mapping build settings)
+	- https://depot.dev/blog/xcode-compilation-caching-with-depot-cache
 
 ### Xcode: Talks
 
