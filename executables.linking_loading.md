@@ -271,6 +271,10 @@ See also:
 - ELF symbol interposition and RTLD_LOCAL
 	- 2022; Kyle Huey
 	- https://pernos.co/blog/interposition-rtld-local/
+- Decoupling the Unix Dynamic Linker from the C Library
+	- 2026
+	- Rui Ueyama, Takahiro Shinagawa
+	- https://arxiv.org/abs/2612.23815
 - Faster Program Loading on Linux
 	- 2026
 	- Rui Ueyama, Takahiro Shinagawa
