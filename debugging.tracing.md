@@ -257,6 +257,9 @@ non-sampling-based processor tracing: [Intel BTS (Branch Trace Store)](#intel-bt
 		- Google Tech Talks; August 15, 2007; Bryan Cantrill
 		- https://www.youtube.com/watch?v=TgmA48fILq8
 		- https://www.youtube.com/watch?v=6chLw2aodYQ
+- LogBrew C++ SDK: MIT-licensed C++17 SDK for error tracking, structured logging, and distributed tracing
+	- https://github.com/LogBrewCo/sdk/tree/main/cpp/logbrew-cpp
+	- https://logbrew.co
 - minitrace: Simple C/C++ library for producing JSON traces suitable for Chrome's built-in trace viewer (about:tracing)
 	- https://github.com/hrydgard/minitrace
 - Phosphor: High performance event tracing
