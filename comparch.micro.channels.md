@@ -365,6 +365,15 @@ See also: [Computer Architecture](comparch.md)
 
 ## Defense: Cache
 
+### Defense: Cache: 2026
+
+- SeqAss: Using Sequential Associative Caches to Mitigate Conflict-Based Cache Attacks With Reduced Cache Misses and Performance Overhead
+	- 2026 IEEE Symposium on Security and Privacy (S&P)
+	- Wei Song, Zhidong Wang, Jinchi Han, Da Xie, Hao Ma, Peng Liu
+	- https://doi.org/10.1109/SP63933.2026.00073
+	- https://doi.org/10.5281/zenodo.17248489
+	- https://wsong83.github.io/publication/comparch/sp2026.pdf
+
 ### Defense: Cache: 2025
 
 - Reverse-Engineering the Address Translation Caches
